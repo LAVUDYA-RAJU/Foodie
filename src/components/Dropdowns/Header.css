@@ -1,0 +1,79 @@
+
+ .button{
+    position: absolute;
+      background-color: white;
+      color:blue;
+      left: 74%;
+
+}
+.button:hover{
+  background-color: white;
+  color: blue;
+}
+.loginpara{
+    position: absolute;
+    left: 85%;
+    margin-top: 20px;
+
+}
+.loginpara a{
+text-decoration: none;
+color: black;
+}
+.urbanpro-img{
+    height: 60px;
+    width: 180px;
+}
+.singup-para{
+    color: blue;
+    text-align: center;
+    margin-top: 15px;
+}
+.button1{
+    margin-top: 15px;
+}
+.Navbar.Toggle:hover {
+    border: none;
+  }
+  @media (max-width: 450px) {
+    .urbanpro-img{
+        height: 50px;
+        width: 140px;
+    }
+    .button{
+        position: absolute;
+        background-color: white;
+        color: blue;
+        left: 50%;
+        font-size: 13px;
+
+    }
+    .navbar-toggler {
+        display: none;
+      }
+ }
+
+@media (min-width: 600px) and (max-width: 900px) {
+    .button{
+        left: 74%;
+        font-size: 14px;
+    }
+    .loginpara{
+        left: 92%;
+        font-size: 15px;
+    }
+    .urbanpro-img{
+        height: 50px;
+        width: 150px;
+    }
+    .singup-para{
+        margin-top: 10px;
+    }
+    .button1{
+        margin-top: 10px;
+    }
+    .navbar-toggler {
+        display: none;
+      }
+}
+

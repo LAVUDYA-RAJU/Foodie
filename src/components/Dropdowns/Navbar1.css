@@ -1,0 +1,22 @@
+/* .position-relative {
+    position: relative;
+  }
+
+  .search-input {
+    padding-right: 2rem; 
+  }
+
+  .search-icon {
+    position: absolute;
+    right: 30px; 
+    bottom: 0px;
+    transform: translateY(-50%);
+    pointer-events: none; 
+  }
+  .search-input{
+   border: 1px solid gray;
+   height: 50px;
+   width: 300px;
+   margin-left: 80px;
+   margin-top: -35px;
+  } */

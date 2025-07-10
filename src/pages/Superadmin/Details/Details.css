@@ -1,0 +1,15 @@
+.Image-Student2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .Image-Student2 .card {
+    width: 80%; 
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+  .Image-Student2 .card p{
+  text-align: left;
+  }

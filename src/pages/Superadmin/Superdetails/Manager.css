@@ -1,0 +1,7 @@
+.bg-light {
+  background-color: #e1ecf8 !important; /* Light grey background */
+}
+ 
+.rounded {
+  border-radius: 0.25rem !important; /* Rounded corners */
+}

@@ -1,0 +1,70 @@
+.student-list-container {
+    font-family: Arial, sans-serif;
+  }
+  
+  .student-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f0f4f8;
+  }
+  
+  .student-list-header h1 {
+    margin: 0;
+  }
+  
+  .student-list-search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 5px;
+    border-radius: 5px;
+    margin-right: 50px;
+    width: 40%;
+  }
+  
+  .student-list-search-bar input {
+    border: none;
+    outline: none;
+    margin-left: 5px;
+  }
+  
+  .student-list-new-student-button {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .student-list-new-student-button:hover {
+    background-color: #5751d1;
+  }
+  
+  .student-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .student-list-table th, .student-list-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  .student-list-table th {
+    background-color: #f0f4f8;
+  }
+  
+  .student-list-sidebar {
+    position: fixed;
+    right: 10px;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  

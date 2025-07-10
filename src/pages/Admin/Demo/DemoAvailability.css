@@ -1,0 +1,67 @@
+
+#DemoAvailability-card{
+    height: 400px;
+   
+}
+#DemoAvailability-video{
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+   
+}.containerRR {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+ 
+#DemoAvailability-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+ 
+.cardD img {
+    width: 50%;
+    height: auto;
+  /* margin-left: 100px; */
+ 
+}
+ 
+.cardD .card-textD {
+    text-align: left;
+}
+ 
+.embed-responsive {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    margin-top: 1rem;
+}
+ 
+.embed-responsive .embed-responsive-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+ 
+.cardD {
+    border: 2px solid #ddd; /* Light grey border */
+    border-radius: 8px;     /* Rounded corners */
+    padding: 15px;          /* Some padding inside the card */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+    background-color: #fff; /* Background color for the card */
+    overflow: hidden;       /* Ensure content stays within the card */
+}
+
+.card-textD {
+    margin-bottom: 10px; /* Space between text lines */
+}

@@ -1,0 +1,256 @@
+.urbanpro-learning-platform {
+    background-color: #CCEAF4;
+    padding: 20px;
+    height: auto;
+  }
+  
+  .image-right-learningstd {
+    border-radius: 20px;
+    width: 80%;
+    margin-top: 100px;
+    margin-left: 70px;
+  }  
+  @media (max-width: 767px) {
+    .urbanpro-learning-platform {
+      padding: 30px;
+      margin-top: 35px;
+    }
+  
+    .image-right-learningstd {
+      width: 100%;
+      margin-top: 20px;
+      margin-left: 0;
+    }
+  }
+  
+  @media (min-width: 768px) and (max-width: 991px) {
+    .urbanpro-learning-platform {
+      margin-top: 55px;
+    }
+  
+    .image-right-learningstd {
+      width: 100%;
+      margin-top: 10px;
+      margin-left: 0;
+    }
+  }
+.urbanpro-learning-platform-cards {
+  padding: 20px;
+}
+
+.teachers-images {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card {
+  overflow: hidden;
+}
+@media only screen 
+  and (min-device-width: 768px) 
+  and (max-device-width: 1024px) 
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 2) {
+
+  .carousel .react-multi-carousel-item {
+    width: calc(100% / 1); 
+  }
+
+  .teachers-images {
+    width: 40%; 
+  }
+}
+
+@media only screen 
+  and (min-device-width: 1024px) 
+  and (max-device-height: 768px) 
+  and (orientation: landscape)
+  and (-webkit-min-device-pixel-ratio: 2) {
+
+  .carousel .react-multi-carousel-item {
+    width: calc(100% / 1); 
+  }
+
+  .teachers-images {
+    width: 50%; 
+  }
+}
+.react-multi-carousel-item {
+  padding: 10px; 
+}
+
+.review-container {
+  padding: 20px;
+  margin-top: 30px;
+
+  background-color: #CCEAF4;
+}
+
+.review-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.review-cards-container {
+  padding: 0 15px;
+}
+
+.review-carousel .react-multi-carousel-list {
+  display: flex;
+}
+
+.review-card {
+  margin: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+  transform: scale(1.05);
+}
+
+.review-stars {
+  margin-bottom: 10px;
+}
+
+.review-stars i {
+  color: #f1c40f;
+}
+
+.review-card img {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover; 
+}
+.homepage-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  margin: 0 10px;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.stepLine {
+  width: 20px;
+  height: 2px;
+  background-color: #000;
+  margin: 0 10px;
+}
+
+.work-sections {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.work-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 30%;
+  margin: 20px 0;
+  border-right: 2px solid #ddd; 
+  padding-right: 20px; 
+}
+
+.work-block:last-child {
+  border-right: none; 
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+}
+
+.title {
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.description {
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .steps-container {
+      flex-direction: row;
+  }
+
+  .stepLine {
+      display: block;
+  }
+
+  .work-sections {
+      flex-direction: row;
+      flex-wrap: wrap;
+  }
+
+  .work-block {
+      flex: 1 1 100%;
+      max-width: 100%;
+      margin: 10px 0;
+      border-right: none; 
+      padding-right: 0; 
+  }
+}
+.teach-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.teach-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.teach-image {
+  display: flex;
+  justify-content: center;
+}
+.responsive-img {
+  max-width: 80%;
+  border-radius: 5px;
+  height: auto;
+}
+.button-group {
+  margin-top: 20px;
+}
+@media (max-width: 768px) {
+  .teach-section {
+      padding: 10px;
+  }
+  
+  .teach-info, .teach-image {
+      text-align: center;
+  }
+  
+  .teach-image {
+      order: -1; 
+  }
+  
+  .button-group {
+      justify-content: center;
+  }
+}

@@ -1,0 +1,32 @@
+ .user-info {
+    margin-left: 30px;
+    
+  }
+  
+  .img-thumbnail {
+    max-width: 100px;
+    
+  }
+  
+  h2 {
+    margin-left: 20px; 
+  }
+  
+  .dropdown-button {
+    margin-left: 30px;
+    
+  }
+  
+  .rbc-calendar {
+    margin-left: 30%; 
+
+  }
+
+.modal-body-custom {
+    padding-top: 10px; 
+  }
+  
+  .modal-body-custom .form-group {
+    margin-bottom: -3px; 
+  }
+   

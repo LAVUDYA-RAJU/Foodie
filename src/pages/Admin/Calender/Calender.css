@@ -1,0 +1,139 @@
+/* Calender.css */
+#calender41{
+  width: 1600px;
+}
+@media (max-width: 1200px) {
+  .body-style {
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+ 
+  .header-style {
+    flex-direction: column;
+  }
+ 
+  .back-arrow-style {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+ 
+  .circle-style {
+    width: 50px;
+    height: 40px;
+  }
+ 
+  .h4-style {
+    font-size: 22px;
+  }
+ 
+  .h5-style {
+    font-size: 1.5rem;
+  }
+ 
+  .list-item-text-primary-style {
+    font-size: 1rem;
+  }
+ 
+  .list-item-text-secondary-style {
+    font-size: 0.9rem;
+  }
+ 
+  .mt-4 {
+    margin-top: 1rem !important;
+  }
+}
+ 
+@media (max-width: 768px) {
+  .body-style {
+    padding-top: 1rem;
+  }
+ 
+  .header-style {
+    margin-bottom: 0.5rem;
+  }
+ 
+  .circle-style {
+    width: 40px;
+    height: 30px;
+    margin-right: 5px;
+  }
+ 
+  .h4-style {
+    font-size: 18px;
+  }
+ 
+  .h5-style {
+    font-size: 1.2rem;
+  }
+ 
+  .mb4-p-style {
+    font-size: 0.9rem;
+  }
+ 
+  .list-item-text-primary-style {
+    font-size: 0.9rem;
+  }
+ 
+  .list-item-text-secondary-style {
+    font-size: 0.8rem;
+  }
+ 
+  .text-center {
+    text-align: center !important;
+  }
+}
+ 
+@media only screen and (max-width: 480px) {
+  .body-style {
+    /* padding-left: 0.5rem;
+    padding-right: 0.5rem; */
+    margin: 10px;
+  }
+  #calender41{
+    width: 350px;
+  }
+  .header-style {
+    flex-direction: column;
+  }
+ 
+  .circle-style {
+    width: 35px;
+    height: 25px;
+    font-size: 0.8rem;
+  }
+ 
+  .h4-style {
+    font-size: 16px;
+  }
+ 
+  .h5-style {
+    font-size: 1rem;
+  }
+ 
+  .mb4-p-style {
+    font-size: 0.8rem;
+  }
+ 
+  .list-item-text-primary-style {
+    font-size: 0.8rem;
+  }
+ 
+  .list-item-text-secondary-style {
+    font-size: 0.7rem;
+  }
+ 
+  .mt-4 {
+    margin-top: 0.5rem !important;
+  }
+ 
+  .text-center {
+    text-align: center !important;
+  }
+ 
+  .card {
+    padding: 1rem;
+  }
+}
+ 
+ 

@@ -1,0 +1,1087 @@
+/* .location-pp{
+    text-align: left;
+    width: 80%;
+    height: 60px;
+    border-radius: 5px;
+   background-color: white;
+   color: black;
+   border-color: rgb(244, 247, 249);
+ 
+}
+.hover-card {
+    transition: transform 0.2s;
+  }
+ 
+  .hover-card:hover {
+    transform: scale(1.05);
+  }
+.another-button-p{
+    position: absolute;
+    top: 30px;
+    right: 80px;
+    width: 80px;
+    height: 40px;
+   border-radius: 5px;
+   background-color:#2d8bea;
+   color: white;
+}
+.headingsection-onlineclasses{
+    position: relative;
+     height: 520px;
+     width: 100%;
+     color: #333;
+     padding: 55px;
+      position: relative;
+ 
+ 
+}
+.backgroung-image {
+    width: 100%;
+    height: 730px;
+    background-image: url('../../Assets/BgImage.png');
+ 
+    background-position: center;
+    margin-top: 2%;
+    background-size: contain;
+    background-size: 100% 730px;
+ }
+ 
+.bottom-left-next{
+    position: absolute;
+     bottom: 60px;
+    right: 40px ;
+    width: 80px;
+    height: 40px;
+   border-radius: 5px;
+   background-color:#2d8bea;
+   color: white;
+ 
+}
+.back-button{
+    position: relative;
+    bottom: 60px;
+   right: 4px ;
+   width: 80px;
+   height: 40px;
+  border-radius: 5px;
+  background-color:#2d8bea;
+  color: white;
+   margin-right: 650px;
+ 
+}
+.heading{
+    font-size: 16px;
+    margin-top: 60px;
+    color: rgb(10, 10, 10);
+    font-weight: bold;
+}
+.heading1{
+    font-size: 16px;
+    margin-top: 25px;
+    color: gray;
+    font-weight: bold;
+}
+.select-para{
+    font-size: 14px;
+    margin-top: 25px;
+}
+.Notsure-para{
+    font-size: 14px;
+    color: blue;
+    margin-top: 100px;
+}
+ 
+ .input{
+    border: 0.5px solid gray;
+    color: gray;
+    height: 42px;
+    width: 700px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-top: 40px;
+}
+.paragraph{
+    text-align: right;
+    margin-right: 25px;
+    margin-top: 8px;
+    color: blue;
+}
+.Tutor-para{
+    color: gray;
+    margin-top: 70px;
+}
+.create-para{
+    font-size: 14px;
+    color: gray;
+   text-decoration: dotted underline;
+   margin-top: -12px;
+}
+.form-check-label {
+ 
+        position: absolute;
+        margin-right: 620px;
+        margin-top: 10px;
+        left: 50px;
+ 
+}
+.rangeperhour{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.search-bar{
+    text-align: start;
+    color: gray;
+    height: 40px;
+    width: 700px;
+   border-radius: 5px;
+   margin-top: 20px;
+}
+.search-bar1{
+    text-align: start;
+    color: gray;
+    height: 40px;
+    width: 700px;
+   border-radius: 5px;
+   margin-top: 30px;
+}
+.custom-form-check {
+display: inline-block;
+    height: 35px;
+    width: 250px;
+}
+.custom-radio .form-check-input {
+    border: 2px solid black;
+    box-shadow: blue;
+  }
+ 
+  .custom-radio .form-check-input:checked {
+    background-color: blue;
+    border: 2px solid black;
+  }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+.check-switch{
+border: none;
+margin-left: 650px;
+margin-top: -35px;
+}
+.letfew-para{
+    font-size: 12px;
+    margin-top: 20px;
+}
+.signing-para{
+    color: blue;
+    margin-top: 20px;
+}
+.background-heading{
+    color: white;
+text-align: center;
+padding-top: 50px;
+}
+.cardborder{
+ 
+    position: absolute;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+       text-align: center;
+        width: 55%;
+ 
+          overflow: hidden;
+           margin-top:10px;
+           background-color:white ;
+}
+ 
+ 
+.no-background {
+    background-image: none;
+    background-color: white;
+    border:none;
+}
+.no-border {
+    border: none;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+@media (max-width: 1200px) {
+ 
+     .location-pp, .input, .search-bar, .search-bar1 {
+        width: 95%;
+        margin-top: 20px;
+        font-size: 10px;
+    }
+    .paragraph{
+        margin-left: 50px;
+    }
+    .create-para,.Tutor-para{
+        margin-top: 0px;
+ 
+    }
+ 
+    .back-button {
+        margin-right: 500px;
+    }
+ 
+    .form-check-label {
+        margin-right: 500px;
+ 
+    }
+ 
+ 
+ 
+    .another-button-p {
+        right: 50px;
+    }
+ 
+    .bottom-left-next, .back-button, .another-button-p {
+        width: 60px;
+        height: 30px;
+    }
+    .cardborder{
+        width: 90%;
+        height: auto;
+        position: absolute;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+       text-align: center;
+         min-height: 820px;
+          overflow: hidden;
+           margin-top:20px;
+           background-color:white ;
+ 
+ 
+    }
+    .heading{
+        margin-top: 0px;
+    }
+    .border-line{
+        margin-top: 50px;
+    }
+   .bottom-left-next{
+ 
+ left: 150px;
+  bottom: 45px;
+ 
+   }
+   .back-button{
+    display: none;
+ 
+}
+}
+ 
+ 
+ 
+ @media (min-width: 600px) and (max-width: 900px) {
+ 
+    .location-pp {
+        text-align: left;
+        width: 80%;
+        height: 60px;
+        border-radius: 5px;
+        background-color: white;
+        color: black;
+        border-color: rgb(244, 247, 249);
+ 
+    }
+ 
+ 
+    .another-button-p {
+        position: absolute;
+        top: 30px;
+        right: 80px;
+        width: 80px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: #2d8bea;
+        color: white;
+    }
+ 
+    .headingsection-onlineclasses {
+        position: relative;
+        height: 520px;
+        width: 100%;
+        color: #333;
+        padding: 55px;
+    }
+ 
+    .backgroung-image {
+        width: 100%;
+        height: 1030px;
+        background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMGVyy0YYMG7fcxRNgLF624S-55Lp4CF5-w&s');
+        background-size: cover;
+        background-position: center;
+        margin-bottom: 0px;
+    }
+ 
+    .bottom-left-next {
+        position: absolute;
+        bottom: 10px;
+        right: 20px;
+        width: 80px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: #2d8bea;
+        color: white;
+        text-align: center;
+        margin-left: 180px;
+ 
+    }
+ 
+    .back-button {
+        position: relative;
+        bottom: 10px;
+        right: 20px;
+        width: 80px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: #2d8bea;
+        color: white;
+        margin-right: 650px;
+    }
+ 
+    .heading {
+        font-size: 16px;
+        margin-top: 60px;
+        color: gray;
+        font-weight: bold;
+    }
+ 
+    .heading1 {
+        font-size: 16px;
+        margin-top: 25px;
+        color: gray;
+        font-weight: bold;
+    }
+ 
+    .select-para {
+        font-size: 14px;
+        margin-top: 25px;
+    }
+ 
+    .Notsure-para {
+        font-size: 14px;
+        color: blue;
+        margin-top: 100px;
+    }
+ 
+    .input {
+        border: 0.5px solid gray;
+        color: gray;
+        height: 42px;
+        width: 700px;
+        border-radius: 4px;
+        font-size: 13px;
+        margin-top: 40px;
+    }
+ 
+    .paragraph {
+        text-align: right;
+        margin-right: 25px;
+        margin-top: 8px;
+        color: blue;
+    }
+ 
+    .Tutor-para {
+        color: gray;
+        margin-top: 70px;
+    }
+ 
+    .create-para {
+        font-size: 14px;
+        color: gray;
+        text-decoration: dotted underline;
+        margin-top: -12px;
+    }
+ 
+    .form-check-label {
+        position: relative;
+        margin-right: 620px;
+        margin-top: 10px;
+    }
+ 
+    .rangeperhour {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+ 
+    .search-bar {
+        text-align: start;
+        color: gray;
+        height: 40px;
+        width: 700px;
+        border-radius: 5px;
+        margin-top: 20px;
+    }
+ 
+    .search-bar1 {
+        text-align: start;
+        color: gray;
+        height: 40px;
+        width: 700px;
+        border-radius: 5px;
+        margin-top: 30px;
+    }
+ 
+    .custom-form-check {
+        display: inline-block;
+        height: 35px;
+        width: 250px;
+    }
+ 
+    .check-switch {
+        border: none;
+        margin-left: 650px;
+        margin-top: -35px;
+    }
+ 
+    .letfew-para {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+ 
+    .signing-para {
+        color: blue;
+        margin-top: 20px;
+    }
+ 
+    .background-heading {
+        color: white;
+        text-align: center;
+        padding-top: 50px;
+    }
+ 
+    .cardborder {
+        position: relative;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        text-align: center;
+        width: 55%;
+        min-height: 80%;
+        overflow: hidden;
+        margin-top: 20px;
+        background-color: white;
+    }
+ 
+}
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .cardborder {
+        width: 80%;
+        min-height: 800px;  
+    }
+    .bottom-left-next{
+        margin-left: 380px;
+        margin-bottom: 80px;
+    }
+    .back-button{
+        margin-left: 50px;
+        margin-top: 150px;
+       
+    }
+    .input{
+        width: 90%;
+    }
+}
+ 
+@media only screen and (max-width: 480px) {
+    .cardborder {
+        width: 90%;
+        min-height: auto;
+        margin-bottom: 10px;
+    }
+    .bottom-left-next{
+        margin-left: 120px;
+        margin-bottom: 12px;
+    }
+    .back-button{
+        margin-left: 20px;
+        text-align: center;
+    }
+} */
+ 
+ 
+.location-pp{
+    text-align: left;
+    width: 80%;
+    height: 60px;
+    border-radius: 5px;
+   background-color: white;
+   color: black;
+   border-color: rgb(244, 247, 249);
+ 
+}
+.hover-card {
+    transition: transform 0.2s;
+  }
+ 
+  .hover-card:hover {
+    transform: scale(1.05);
+  }
+.another-button-p{
+    position: absolute;
+    top: 30px;
+    right: 80px;
+    width: 80px;
+    height: 40px;
+   border-radius: 5px;
+   background-color:#2d8bea;
+   color: white;
+}
+.headingsection-onlineclasses{
+    position: relative;
+     height: 520px;
+     width: 100%;
+     color: #333;
+     padding: 55px;
+      position: relative;
+ 
+ 
+}
+.backgroung-image {
+    width: 100%;
+    height: 730px;
+    background-image: url('../../Assets/BgImage.png');
+    /* background-size: cover; */
+    background-position: center;
+    margin-top: 2%;
+    background-size: contain;
+    background-size: 100% 730px;
+ }
+ 
+.bottom-left-next{
+    position: absolute;
+     bottom: 60px;
+    right: 40px ;
+    width: 80px;
+    height: 40px;
+   border-radius: 5px;
+   background-color:#2d8bea;
+   color: white;
+ 
+}
+.back-button{
+    position: relative;
+    bottom: 60px;
+   right: 4px ;
+   width: 80px;
+   height: 40px;
+  border-radius: 5px;
+  background-color:#2d8bea;
+  color: white;
+   margin-right: 650px;
+ 
+}
+.heading{
+    font-size: 16px;
+    margin-top: 60px;
+    color: rgb(10, 10, 10);
+    font-weight: bold;
+}
+.heading1{
+    font-size: 16px;
+    margin-top: 25px;
+    color: gray;
+    font-weight: bold;
+}
+.select-para{
+    font-size: 14px;
+    margin-top: 25px;
+}
+.Notsure-para{
+    font-size: 14px;
+    color: blue;
+    margin-top: 100px;
+}
+ 
+ .input{
+    border: 0.5px solid gray;
+    color: gray;
+    height: 42px;
+    width: 700px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-top: 40px;
+}
+.paragraph{
+    text-align: right;
+    margin-right: 25px;
+    margin-top: 8px;
+    color: blue;
+}
+.Tutor-para{
+    color: gray;
+    margin-top: 70px;
+}
+.create-para{
+    font-size: 14px;
+    color: gray;
+   text-decoration: dotted underline;
+   margin-top: -12px;
+}
+.form-check-label {
+ 
+        position: absolute;
+        margin-right: 620px;
+        margin-top: 10px;
+        left: 50px;
+ 
+}
+.rangeperhour{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.search-bar{
+    text-align: start;
+    color: gray;
+    height: 40px;
+    width: 700px;
+   border-radius: 5px;
+   margin-top: 20px;
+}
+.search-bar1{
+    text-align: start;
+    color: gray;
+    height: 40px;
+    width: 700px;
+   border-radius: 5px;
+   margin-top: 30px;
+}
+.custom-form-check {
+display: inline-block;
+    height: 35px;
+    width: 250px;
+}
+.custom-radio .form-check-input {
+    border: 2px solid black;
+    box-shadow: blue;
+  }
+ 
+  .custom-radio .form-check-input:checked {
+    background-color: blue;
+    border: 2px solid black;
+  }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+.check-switch{
+border: none;
+margin-left: 650px;
+margin-top: -35px;
+}
+.letfew-para{
+    font-size: 12px;
+    margin-top: 20px;
+}
+.signing-para{
+    color: blue;
+    margin-top: 20px;
+}
+.background-heading{
+    color: white;
+text-align: center;
+padding-top: 50px;
+}
+.cardborder{
+ 
+    position: absolute;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+       text-align: center;
+        width: 55%;
+         /* min-height: 500px; */
+          overflow: hidden;
+           margin-top:10px;
+           background-color:white ;
+}
+ 
+ 
+/* Existing CSS */
+ 
+/* Add this CSS */
+.no-background {
+    background-image: none;
+    background-color: white;
+    border:none;
+}
+.no-border {
+    border: none;
+}
+ 
+ 
+ 
+ 
+ 
+/* Responsive styles */
+@media (max-width: 1200px) {
+ 
+     .location-pp, .input, .search-bar, .search-bar1 {
+        width: 95%;
+        margin-top: 20px;
+        font-size: 10px;
+    }
+    .paragraph{
+        margin-left: 50px;
+    }
+    .create-para,.Tutor-para{
+        margin-top: 0px;
+ 
+    }
+ 
+    .back-button {
+        margin-right: 500px;
+    }
+ 
+    .form-check-label {
+        margin-right: 500px;
+ 
+    }
+ 
+ 
+ 
+    .another-button-p {
+        right: 50px;
+    }
+ 
+    .bottom-left-next, .back-button, .another-button-p {
+        width: 60px;
+        height: 30px;
+    }
+    .cardborder{
+        width: 90%;
+        height: auto;
+        position: absolute;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+       text-align: center;
+         min-height: 820px;
+          overflow: hidden;
+           margin-top:20px;
+           background-color:white ;
+ 
+ 
+    }
+    .heading{
+        margin-top: 0px;
+    }
+    .border-line{
+        margin-top: 50px;
+    }
+   .bottom-left-next{
+ 
+ left: 150px;
+  bottom: 45px;
+ 
+   }
+   .back-button{
+    display: none;
+ 
+}
+}
+ 
+ 
+ 
+/* tablet view */
+ @media (min-width: 600px) and (max-width: 900px) {
+ 
+    .location-pp {
+        text-align: left;
+        width: 80%;
+        height: 60px;
+        border-radius: 5px;
+        background-color: white;
+        color: black;
+        border-color: rgb(244, 247, 249);
+ 
+    }
+    /* .cardborder {
+        height: 80%;
+        width: 90%;
+    } */
+ 
+    .another-button-p {
+        position: absolute;
+        top: 30px;
+        right: 80px;
+        width: 80px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: #2d8bea;
+        color: white;
+    }
+ 
+    .headingsection-onlineclasses {
+        position: relative;
+        height: 520px;
+        width: 100%;
+        color: #333;
+        padding: 55px;
+    }
+ 
+    .backgroung-image {
+        width: 100%;
+        height: 1030px;
+        /* background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMGVyy0YYMG7fcxRNgLF624S-55Lp4CF5-w&s'); */
+        background-size: cover;
+        background-position: center;
+        margin-bottom: 0px;
+    }
+ 
+    .bottom-left-next {
+        position: absolute;
+        bottom: 10px;
+        right: 20px;
+        width: 80px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: #2d8bea;
+        color: white;
+        text-align: center;
+        margin-left: 180px;
+ 
+    }
+ 
+    .back-button {
+        position: relative;
+        bottom: 10px;
+        right: 20px;
+        width: 80px;
+        height: 40px;
+        border-radius: 5px;
+        background-color: #2d8bea;
+        color: white;
+        margin-right: 650px;
+    }
+ 
+    .heading {
+        font-size: 16px;
+        margin-top: 60px;
+        color: gray;
+        font-weight: bold;
+    }
+ 
+    .heading1 {
+        font-size: 16px;
+        margin-top: 25px;
+        color: gray;
+        font-weight: bold;
+    }
+ 
+    .select-para {
+        font-size: 14px;
+        margin-top: 25px;
+    }
+ 
+    .Notsure-para {
+        font-size: 14px;
+        color: blue;
+        margin-top: 100px;
+    }
+ 
+    .input {
+        border: 0.5px solid gray;
+        color: gray;
+        height: 42px;
+        width: 700px;
+        border-radius: 4px;
+        font-size: 13px;
+        margin-top: 40px;
+    }
+ 
+    .paragraph {
+        text-align: right;
+        margin-right: 25px;
+        margin-top: 8px;
+        color: blue;
+    }
+ 
+    .Tutor-para {
+        color: gray;
+        margin-top: 70px;
+    }
+ 
+    .create-para {
+        font-size: 14px;
+        color: gray;
+        text-decoration: dotted underline;
+        margin-top: -12px;
+    }
+ 
+    .form-check-label {
+        position: relative;
+        margin-right: 620px;
+        margin-top: 10px;
+    }
+ 
+    .rangeperhour {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+ 
+    .search-bar {
+        text-align: start;
+        color: gray;
+        height: 40px;
+        width: 700px;
+        border-radius: 5px;
+        margin-top: 20px;
+    }
+ 
+    .search-bar1 {
+        text-align: start;
+        color: gray;
+        height: 40px;
+        width: 700px;
+        border-radius: 5px;
+        margin-top: 30px;
+    }
+ 
+    .custom-form-check {
+        display: inline-block;
+        height: 35px;
+        width: 250px;
+    }
+ 
+    .check-switch {
+        border: none;
+        margin-left: 650px;
+        margin-top: -35px;
+    }
+ 
+    .letfew-para {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+ 
+    .signing-para {
+        color: blue;
+        margin-top: 20px;
+    }
+ 
+    .background-heading {
+        color: white;
+        text-align: center;
+        padding-top: 50px;
+    }
+ 
+    .cardborder {
+        position: relative;
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        text-align: center;
+        width: 55%;
+        min-height: 80%;
+        overflow: hidden;
+        margin-top: 20px;
+        background-color: white;
+    }
+ 
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+    .hover-card {
+        width: 20rem !important;
+        height: 550px !important;
+        gap: 10px;
+      }
+    
+      .hover-card .card-title {
+        height: 80px !important;
+      }
+    
+      .hover-card .card-text {
+        margin-left: 20% !important;
+      }
+    
+      .hover-card .card-body {
+        padding: 10px !important;
+      }
+    
+      .hover-card .form-check {
+        padding: 5px !important;
+      }
+    .cardborder {
+        width: 90%;
+        min-height: 800px;  
+    }
+    .bottom-left-next{
+        margin-left: 380px;
+        margin-bottom: 80px;
+    }
+    .back-button{
+        margin-left: 50px;
+        margin-top: 150px;
+       
+    }
+    .input{
+        width: 90%;
+    }
+    .card-wrapper #none1 {
+        width: 80%; /* Adjust to desired width */
+        height: 550px; /* Adjust to desired height */
+      }
+}
+ 
+@media only screen and (max-width: 480px) {
+    .cardborder {
+        width: 90%;
+        min-height: auto;
+        margin-bottom: 10px;
+    }
+    .signup-form-group h3{
+        font-size: 13px;
+    }
+    .bottom-left-next{
+        margin-left: 120px;
+        margin-bottom: 12px;
+    }
+    .back-button{
+        margin-left: 20px;
+        text-align: center;
+    }
+    .card-text {
+        margin-left: 25px; /* Reset margin-left for mobile */
+        text-align: left; /* Align text to the left */
+      }
+}
+.card-container {
+    display: flex;
+    flex-direction: row;
+  }
+ 
+  .card-wrapper {
+    margin: 10px 0; /* Margin for spacing between cards */
+  }
+ 
+  @media (max-width: 768px) {
+    .card-container {
+      flex-direction: column; /* Switch to row layout for smaller screens */
+      flex-wrap: wrap; /* Allow cards to wrap */
+    }
+ 
+    .card-wrapper {
+      flex: 1 1 calc(50% - 20px); /* Two cards per row with spacing */
+      margin: 10px; /* Add margin for spacing */
+    }
+
+  }
+ 

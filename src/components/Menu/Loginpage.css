@@ -1,0 +1,157 @@
+.navbar{
+    font-family: "Gill Sans", sans-serif;
+}
+.button{
+    position: absolute;
+    background-color: white;
+    color: blue;
+    left: 74%;
+ 
+}
+.button:hover{
+  background-color: white;
+  color: blue;
+  box-shadow: 5px;
+}
+.loginpara{
+    position: absolute;
+    left: 85%;
+    margin-top: 20px;
+ 
+}
+.loginpara a{
+text-decoration: none;
+color: black;
+}
+.urbanpro-img{
+    height: 60px;
+    width: 180px;
+    position: absolute;
+    top: 5%;
+    right: 84%;
+}
+.singup-para{
+    color: blue;
+    text-align: center;
+    margin-top: 15px;
+}
+.button1{
+    margin-top: 15px;
+}
+.Navbar.Toggle:hover {
+    border: none;
+  }
+.dropcontent{
+    width: 800px;
+    height: 220px;
+    position: absolute;
+    left: -25% !important;
+    top: 130% !important;
+    transition: all 0.1s ease;
+}
+.dropcontent1{
+    width: 900px;
+    height: 220px;
+    position: absolute;
+    left: -300% !important;
+    top: 130% !important;
+}
+.dropcontent .column{
+    border: 1px;
+    border-color: gainsboro;
+    border-style: solid;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    height: 185px;
+}  
+.dropcontent1 .column{
+    border:1px;
+    border-color: gainsboro;
+    border-style: solid;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    height: 195px;
+} 
+.dropcontent .droptitle{
+    font-weight: bold;
+}
+.dropcontent1 .droptitle{
+    font-weight: bold;
+}
+.navbar1 .container1{
+    justify-content:space-around;
+    width: 900px;
+}
+.hamburger{
+    border: none;
+    position: absolute;
+    left: 90%;
+}
+.hamburger .navbar-toggler{
+    border-style: hidden;
+}
+  /* mobile responsive */
+  @media (max-width: 450px) {
+    .urbanpro-img{
+        height: 50px;
+        width: 140px;
+    }
+    .button{
+        position: absolute;
+        background-color: white;
+        color: blue;
+        left: 50%;
+        font-size: 13px;
+ 
+    }
+    /* .navbar-toggler {
+        display: none;
+      } */
+ 
+ 
+ 
+  }
+
+/* Tablet view styles */
+@media (min-width: 600px) and (max-width: 900px) {
+    .button{
+        left: 74%;
+        font-size: 14px;
+    }
+    .loginpara{
+        left: 92%;
+        font-size: 15px;
+    }
+    .urbanpro-img{
+        height: 50px;
+        width: 150px;
+    }
+    .singup-para{
+        margin-top: 10px;
+    }
+    .button1{
+        margin-top: 10px;
+    }
+    .navbar-toggler {
+        display: none;
+      }
+}
+ 
+@media(max-width: 900px) {
+    .dropdown{
+        display: none;
+    }
+    .hamburger{
+        display: block;
+        position: absolute;
+        left: 85%;
+        top: 10%;
+    }
+    .urbanpro-img{
+        position: absolute;
+        left: 4%;
+    }
+}
+ 

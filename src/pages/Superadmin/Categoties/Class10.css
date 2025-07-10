@@ -1,0 +1,26 @@
+.title{
+  font-size: 30px;
+  display: flex;
+  color: white;
+}
+.mh{
+  background-color: #1976D2;
+  padding: 20px;
+  text-align: center;
+  color: black;
+}
+.modl{
+  margin-top: 20px;
+  
+}
+.btn{
+  margin-left: 10px;
+}
+ 
+.textt{
+  text-align: justify;
+  margin-right: 100px;
+}
+.mt-4{
+  width: 95%;
+}

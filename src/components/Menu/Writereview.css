@@ -1,0 +1,79 @@
+.writereview {
+  background-image: url(../../Assets/laptop.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100% !important;
+  height: 630px !important;
+}
+
+.formreview {
+  position: absolute;
+  width: 600px;
+  height: 485px;
+  top: 15%;
+  background-color: white;
+  left: 29%;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+.writeform {
+  width: 500px;
+  position: absolute;
+  left: 7%;
+  top: 7%;
+}
+
+@media (max-width: 500px) {
+  .formreview {
+    width: 300px;
+    left: 10%;
+  }
+
+  .writeform {
+    width: 250px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 900px) {
+  .formreview {
+    top: 25%;
+    left: 15%;
+  }
+}
+.review-section {
+  padding: 40px 20px;
+}
+ 
+.initials-avatar {
+  background-color: #5bc0de;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+ 
+.custom-submit-btn {
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+}
+ 
+.rating-options .fa-star {
+  cursor: pointer;
+}
+ 
+.review-details .review-card .card-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+ 
+.review-details .review-card .card-subtitle {
+  font-size: 0.9rem;
+}

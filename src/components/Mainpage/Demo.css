@@ -1,0 +1,135 @@
+.demo-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+  }
+  
+  .demo-step-one,
+  .demo-step-two {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    opacity: 0.9;
+  }
+  
+  .demo-title {
+    display: block;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+  
+  .demo-form-group {
+    margin-bottom: 1rem;
+  }
+  
+  .demo-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: bold;
+  }
+  
+  .demo-input {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+  }
+  
+  .demo-mobile-group {
+    display: flex;
+    align-items: center;
+  }
+  
+  .demo-select {
+    width: auto;
+    margin-right: 0.625em;
+  }
+  
+  .demo-button {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    text-align: center;
+    box-sizing: border-box;
+    margin-top: 1rem; /* Ensure there is space between the button and other elements */
+  }
+  
+  .demo-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .demo-footer {
+    margin-top: 1rem;
+    font-size: 0.75rem;
+  }
+  
+  .demo-footer a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .demo-footer a:hover {
+    text-decoration: underline;
+  }
+  
+  .demo-resend-link {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    color: #007bff;
+  }
+  
+  /* Tablet view */
+  @media (max-width: 768px) {
+    .demo-wrapper {
+      padding: 1rem;
+    }
+  
+    .demo-step-one,
+    .demo-step-two {
+      padding: 1rem;
+      max-width: 100%;
+    }
+  
+    .demo-title {
+      font-size: 1.1rem;
+    }
+  }
+  
+  /* Phone view */
+  @media (max-width: 480px) {
+    .demo-wrapper {
+      padding: 0.5rem;
+    }
+  
+    .demo-step-one,
+    .demo-step-two {
+      padding: 10px;
+      max-width: 100%;
+    }
+  
+    .demo-title {
+      font-size: 1rem;
+    }
+  
+    .demo-button {
+      margin-top: 1rem; /* Ensure there is space between the button and other elements */
+    }
+  }
+  

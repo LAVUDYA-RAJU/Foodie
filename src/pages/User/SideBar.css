@@ -1,0 +1,39 @@
+.SSide {
+    position: fixed;
+    top: -3.2%;
+    left: 0;
+    height: 100%;
+    width: 190px;
+    background-color: black;
+    transition: transform 0.3s ease;
+    transform: translateX(-100%);
+    z-index: 1000;
+  }
+ 
+  .SSide.open {
+    transform: translateX(0);
+  }
+ 
+  .SSide.closed {
+    transform: translateX(-100%);
+  }
+ 
+  .main-content {
+    margin-left: 0;
+    transition: margin-left 0.3s ease;
+  }
+ 
+  .SSide.open + .main-content {
+    margin-left: 250px;  
+    }
+ 
+  .nav-link {
+    padding: 10px 15px;
+    text-decoration: none;
+  }
+ 
+  .nav-link:hover {
+    background-color: #e9ecef;
+  }
+ 
+ 

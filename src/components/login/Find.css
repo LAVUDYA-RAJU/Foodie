@@ -1,0 +1,71 @@
+.find-wrapper {
+  width: 100%;
+  max-width: 700px; 
+  margin: 0 auto;
+  padding: 20px;
+  text-align: left;
+}
+
+.find-title {
+  font-size: 24px;
+  color: #0b0b0b;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.find-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.find-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.find-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.find-suggestions-list {
+  position: absolute;
+  width: 100%;
+  max-height: 150px;
+  overflow-y: auto;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+  z-index: 1000;
+}
+
+.find-suggestion-item {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.find-suggestion-item:hover {
+  background-color: #f0f0f0;
+}
+
+.find-button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.find-button:hover {
+  background-color: #0056b3;
+}

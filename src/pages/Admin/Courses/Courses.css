@@ -1,0 +1,215 @@
+/* Main Container */
+.main-container {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 20px;
+    padding-bottom: 80px;
+    position: relative;
+    overflow-x: hidden;
+  }
+  .nav-buttons {
+    display: flex;
+    justify-content: center; 
+    margin-top: 20px; 
+  }
+  
+  .nav-buttons .btn {
+    margin: 0 5px; 
+  }
+  
+  /* Header Title */
+  .header-title {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+   
+  /* Main Content Container */
+  .main-content-container {
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+   
+  /* Navigation Buttons */
+  .course-navigation {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+   
+  .course-navigation button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: 1px solid #007bff;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+   
+  .course-navigation button:hover {
+    background-color: #0056b3;
+  }
+   
+  .course-navigation button.active {
+    background-color: #0056b3;
+  }
+   
+  /* Basic Information Component */
+  .basic-course {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+   
+  .basic-course-1 {
+    display: flex;
+    flex-direction: column;
+  }
+   
+  .label-1 {
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+   
+  .input-1 {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+  }
+   
+  /* Price Component */
+  .price-course {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+   
+  .price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+   
+  .price-table th,
+  .price-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+  }
+   
+  .price-table th {
+    background-color: #f0f0f0;
+  }
+   
+  /* Teacher Profile Component */
+  .teacher-course {
+    padding: 20px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+   
+  .teacher-card {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+  }
+   
+  .teacher-card h3 {
+    margin-top: 0;
+  }
+   
+  .teacher-image {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+   
+  .video-container {
+    margin-top: 20px;
+  }
+   
+  .add-button {
+    padding: 10px 20px;
+    border: 1px solid #007bff;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 230px;
+  }
+   
+  .add-button:hover {
+    background-color: #0056b3;
+  }
+   
+  .teacher-form {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+  }
+   
+  .teacher-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+   
+  .teacher-form input,
+  .teacher-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+   
+  .teacher-form button {
+    padding: 10px 20px;
+    border: 1px solid #007bff;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+   
+  .teacher-form button:hover {
+    background-color: #0056b3;
+  }
+   
+  /* Navigation Buttons */
+  .navigation-buttons {
+    position: absolute;
+    bottom: 7px;
+    width: 90px;
+    left: 150px;
+    right: 200px;
+    display: flex;
+    justify-content: space-between;
+  }
+   
+  .navigation-button {
+    flex: 1;
+    margin: 0 5px;
+  }

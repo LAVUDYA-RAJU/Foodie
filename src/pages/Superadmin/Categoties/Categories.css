@@ -1,0 +1,203 @@
+
+.bg-body-tertiary {
+  overflow-x: hidden;
+}
+ 
+.Coursessssss {
+  margin-left: 30px;
+}
+ 
+.Setttt-1 {
+  font-size: 11px;
+}
+ 
+.Setttt-2 {
+  font-size: 11px;
+  color: blue;
+  cursor: pointer;
+}
+ 
+@media (max-width: 768px) {
+  .custom-navbar {
+    overflow: hidden;
+  }
+  .Setttt-1 {
+    font-size: 0.75rem;
+  }
+  .Coursessssss {
+    margin-left: 0px;
+  }
+}
+ 
+.custom-navbar {
+  overflow: hidden;
+}
+ 
+.Setttt-1 {
+  font-size: 11px;
+}
+ 
+.Setttt-2 {
+  font-size: 11px;
+  color: blue;
+  cursor: pointer;
+}
+ 
+@media (max-width: 768px) {
+  .Setttt-1 {
+    font-size: 10px;
+    margin-left: 1px;
+  }
+  .Coursessssss {
+    margin-right: 15px;
+  }
+  .justify-content-end {
+    width: 10px;
+  }
+}
+ 
+@media (max-width: 576px) {
+  #create-course-mysql {
+    margin-left: 40px;
+  }
+}
+ 
+.custom-card-group-12 {
+  margin-top: 8px;
+  padding: 40px;
+  padding-top: 10px;
+}
+ 
+.MakeImage {
+  height: 290px;
+}
+ 
+.Tittle-1111 {
+  color: #4a75d7;
+  font-size: 15px;
+}
+ 
+.table-footer {
+  width: 100%;
+  border-collapse: collapse;
+}
+ 
+.table-footer td {
+  border-left: 0px solid #ccc;
+  padding: 2px;
+  text-align: center;
+}
+ 
+.table-footer td:first-child {
+  border-left: none;
+}
+ 
+.vertical-line {
+  width: 1px;
+  background-color: #ccc;
+  height: 20px;
+}
+ 
+.Cardbody-courses-makenow {
+  height: 190px;
+}
+ 
+#dropdown-basic-button {
+  margin-left: 30px;
+}
+ 
+@media (max-width: 768px) {
+  .Cards234 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-right: 0px;
+  }
+  .MakeImage {
+    height: 200px;
+  }
+  .Cards234 .card {
+    width: 200%;
+  }
+ 
+  .custom-card {
+    margin-right: 0px;
+  }
+ 
+  .vertical-line {
+    border-left: 2px solid #111111;
+    height: 30px;
+  }
+}
+ 
+@media (max-width: 576px) {
+  .Cards234 {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 16px;
+  }
+}
+/* Categories.css */
+.custom-card {
+  width: 400px;
+  height: 300px;
+  margin-left: 5px auto; /* Center the cards */
+}
+ 
+.MakeImage {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+ 
+.Cardbody-courses-makenow {
+  font-size: 0.8rem; /* Smaller font size */
+  line-height: 1.4;
+  padding: 10px; /* Less padding */
+}
+ 
+.Tittle-1111 {
+  font-size: 1rem; /* Slightly smaller title font size */
+  font-weight: bold;
+  margin-bottom: 5px; /* Less margin */
+}
+ 
+.table-footer td {
+  padding: 0.3rem; /* Less padding */
+}
+ 
+.icon-custom {
+  font-size: 1rem; /* Smaller icons */
+}
+ 
+.table-custom {
+  background-color: #fff;
+}
+ 
+.table-custom thead {
+  background-color: #f8f9fa;
+}
+ 
+.table-row-custom {
+  transition: background-color 0.3s;
+}
+ 
+.table-row-custom:hover {
+  background-color: #f1f1f1;
+}
+ 
+.vertical-line {
+  border-left: 1px solid #dee2e6;
+  height: 20px;
+}
+ 
+.table-footer td {
+  padding: 0.5rem;
+}
+ 
+.text-muted {
+  color: #6c757d;
+}
+ 
+ 

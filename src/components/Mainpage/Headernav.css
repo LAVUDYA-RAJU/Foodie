@@ -1,0 +1,128 @@
+.App {
+    display: flex;
+    flex-direction: column;
+  }
+  .dropdown-title {
+    color: black !important;
+  }
+  
+  .menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: rgb(18, 17, 17);
+  }
+  .sidebar {
+    width: 420px;
+    background-color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-top: 82px;
+    margin-right: 3px;
+    position: fixed;
+    right: 0;
+    top: 0;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+  }
+  .sidebar p {
+    margin: 0;
+    padding: 10px 0;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+  }
+   
+  .sidebar hr {
+    margin: 6px;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    border: none;
+    border-top: 3px solid #ddd;
+  }
+  .button-container {
+    text-align: center;
+    margin: 10px 0;
+  }
+  .button-container button {
+    width: 90%;
+    height: 50px;
+    background-color: #007bff;
+    color: white;
+    padding: 1px 2px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .signup-tutor {
+    text-align: center;
+    color: #4394f7;
+    cursor: pointer;
+    font-weight: lighter;
+    margin-top: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  @media (max-width: 767px) {
+    .sidebar {
+      width: 97%;
+      margin-left: 35px;
+    }
+  }
+  .dropdown-columns {
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 1px;
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 px 8px rgba(0, 0, 0, 0.1);
+   
+  }
+  .colums{
+    margin-top: 14px;
+    margin-left: 30px;
+  }
+  #online-classes-dropdown{
+    color: white;
+    font-size: 18px;
+  }
+  .column {
+    flex: 1;
+    margin: 10 10px;
+  }
+  .column .nav-link {
+    display: block;
+    width: 100%;
+    padding: 5px 0;
+    white-space: nowrap;
+    background-color: transparent;
+    color: white;
+  }
+  .column .nav-link:hover {
+    background-color: transparent;
+    color: white;
+  }
+   
+  @media (max-width: 767px) {
+    .sidebar {
+      width: 97%;
+      margin-left: 35px;
+    }
+  }
+  /* CSS for dropdown title color */
+.dropdown-title {
+    color: black !important;
+  }
+  
+  /* CSS for dropdowns to open on hover */
+  .navbar-nav .nav-item .dropdown-menu {
+    display: none;
+  }
+  
+  .navbar-nav .nav-item:hover .dropdown-menu {
+    display: block;
+  }
+  
+  .dropdown-menu {
+    margin-top: 0;
+  }
+  

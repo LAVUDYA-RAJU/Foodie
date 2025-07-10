@@ -1,0 +1,71 @@
+.success-stories {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: "Gill Sans", sans-serif;
+  }
+.success-stories h1{
+    font-weight: 100;
+    color: gray;
+}
+  .story {
+    border: 0px solid #ccc;
+    padding: 20px;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .story img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+  
+  .story-content {
+    flex: 1;
+  }
+  
+  .story h2 {
+    margin: 0;
+    font-size: 1.5em;
+  }
+  
+  .story p {
+    margin: 10px 0 0 0;
+    font-size: 1em;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .story {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .story img {
+      margin: 0 0 20px 0;
+    }
+  
+    .story-content {
+      text-align: center;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .success-stories {
+      width: 100%;
+      padding: 10px;
+    }
+  
+    .story h2 {
+      font-size: 1.2em;
+    }
+  
+    .story p {
+      font-size: 0.9em;
+    }
+  }
+  

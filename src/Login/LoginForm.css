@@ -1,0 +1,178 @@
+.login-body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+.loginPage-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 450px; 
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    height: 65vh;
+}
+
+.loginPage-container  {
+    text-align: center;
+}
+
+.loginPage-container h1 {
+    margin-bottom: 20px;
+}
+
+.loginPage-inputBox {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.loginPage-inputBox  {
+    padding: 5px;
+    width: 100%;
+    /* border: 1px solid #ccc; */
+    border-radius: 5px;
+}
+
+.icon5 {
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.remember-forget {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    margin-bottom: 20px;
+}
+.loginPage-forgotPassword{
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 70px;
+}
+
+.register-link {
+    margin-top: 20px;
+}
+
+.loginPage-enter {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    font-size: 20px;
+}
+
+.login-button .icon5 {
+    margin-right: 5px;
+}
+.warning {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 569px;
+    background-image: url('../Assets/laptop.avif');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+   
+  .login-overlay {
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+   
+  .loginPage-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+   
+  .loginPage-inputBox {
+    position: relative;
+    margin-bottom: 20px;
+  }
+   
+  .loginPage-inputBox .icon5 {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+  }
+   
+  .loginPage-inputBox .MuiTextField-root {
+    width: 100%;
+  }
+   
+  .remember-forget {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+   
+  .loginPage-forgotPassword {
+    border: none;
+    background: none;
+    color: #007bff;
+    cursor: pointer;
+  }
+   
+  .loginPage-enter {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+   
+  .loginPage-enter:hover {
+    background-color: #0056b3;
+  }
+   
+  .register-link {
+    text-align: center;
+    margin-top: 20px;
+  }
+   
+  .register-link p {
+    margin: 0;
+  }
+   
+  .register-link a {
+    color: #007bff;
+    text-decoration: none;
+  }
+   
+  .register-link a:hover {
+    text-decoration: underline;
+  }

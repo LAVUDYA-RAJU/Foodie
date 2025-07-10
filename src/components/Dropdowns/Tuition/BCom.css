@@ -1,0 +1,59 @@
+/* Responsive styles */
+@media (max-width: 1200px) {
+
+    .location-pp, .input, .search-bar, .search-bar1 {
+       width: 95%;
+       margin-top: 20px;
+       font-size: 10px;
+   }
+   .paragraph{
+       margin-left: 50px;
+   }
+   .create-para,.Tutor-para{
+       margin-top: 0px;
+
+   }
+
+   .back-button {
+       margin-right: 500px;
+   }
+
+   .form-check-label {
+       margin-right: 500px;
+   }
+
+   .check-switch {
+       margin-left: 500px;
+   }
+
+   .another-button-p {
+       right: 50px;
+   }
+
+   .bottom-left-next, .back-button, .another-button-p {
+       width: 60px;
+       height: 30px;
+   }
+   .cardborder{
+       width: 90%;
+       height: 260px;
+
+    min-height: 400px;
+   }
+   .heading{
+       margin-top: 0px;
+   }
+   .border-line{
+       margin-top: 50px;
+   }
+  .bottom-left-next{
+
+left: 150px;
+ bottom: 45px;
+
+  }
+  .back-button{
+   display: none;
+
+}
+}

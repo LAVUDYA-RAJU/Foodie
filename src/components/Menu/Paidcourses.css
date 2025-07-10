@@ -1,0 +1,85 @@
+ .hero-section {
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+  }
+  
+  .hero-section .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+  }
+  
+  .hero-section .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+  }
+  .hero{
+    background-image: url(../../Assets/laptop.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+  }
+
+/*  */
+.urbanbox {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 80%;
+  margin: 0 auto;
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.step {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  width: 80%;
+}
+
+.step-icon {
+  width: 50px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+@media (max-width: 768px) {
+  .urbanbox {
+    padding: 10px;
+  }
+
+  .step {
+    padding: 10px;
+  }
+}

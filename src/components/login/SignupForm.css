@@ -1,0 +1,123 @@
+.signup-container {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.background-overlay {
+  background-color: #F6F6F6;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 800px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.form-title {
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.content-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.image-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 45%;
+}
+
+.side-image {
+  width: 100%;
+  height: 250px; 
+  object-fit: cover; 
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.or-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 20px;
+  color: black;
+  margin-bottom: 10%;
+}
+
+.line {
+  width: 1px;
+  height: 90px;
+  background-color: black;
+}
+
+.or-text {
+  margin: 10px 0;
+  white-space: nowrap;
+}
+
+.action-button {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 10px 0;
+  cursor: pointer;
+  width: 80%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.action-button:hover {
+  background-color: #0056b3;
+}
+
+.find-content {
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .content-container {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .image-wrapper {
+    width: 100%;
+  }
+
+  .or-section {
+    flex-direction: column;
+    align-items: center;
+    margin: 0px 0;
+  }
+
+  .or-text {
+    margin: 10px;
+  }
+
+  .side-image {
+    height: auto; 
+  }
+  /* .action-button{
+    width: 100px;
+    height: 0px;
+  } */
+}

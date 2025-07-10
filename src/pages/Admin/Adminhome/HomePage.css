@@ -1,0 +1,100 @@
+ 
+.topbar .toplink {
+  padding: 30px;
+  list-style: none;
+  text-align: center;
+  background-color: #fff;
+  border: solid 1px silver;
+  border-radius: 5px;
+  color: #000;
+  background: linear-gradient(to right, rgb(220, 227, 235), rgb(115, 161, 245));
+  gap: 10px;
+}
+ 
+.toplink{
+  background-color: rgb(111, 119, 119);
+  color: #fff;
+}
+.secondbar li{
+  list-style: none;
+  padding: 10px;
+  text-align: center;
+  margin-left: 5px;
+  font-size: 11px;
+}
+.secondbar li:hover{
+  background-color: green;
+  color: white;
+  /* border-radius: 30px; */
+ 
+}
+.secondbar1 .second1link{
+  list-style: none;
+  padding: 10px;
+  text-align: center;
+}
+.secondbar1 li button{
+  position: absolute;
+  top: 5%;
+}
+.secondbar1{
+  position: absolute;
+  left: 70%;
+}
+.secondbar{
+  border: 1px silver solid;
+  border-radius: 10px;
+  width: 500px !important;
+}
+.accordionitem{
+  border:none !important;
+}
+@media(max-width: 500px) {
+  .secondbar1 li{
+      display: none;
+  }
+  .secondbar li{
+      font-size: 10px;
+     
+  }
+}
+ 
+@media (min-width:600px) and (max-width:900px){
+  .secondbar{
+      font-size: 10px;
+      width: 400px !important;
+  }
+  .secondbar1{
+      position: absolute;
+      left: 60%;
+  }
+  .topbar li{
+      width: 500px !important;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .secondbar {
+    width: 100% !important;
+    border-radius: 8px;
+  }
+}
+ 
+/* Mobile view */
+@media only screen and (max-width: 480px) {
+  .secondbar {
+    width: 100% !important;
+    border-radius: 5px;
+  }
+  .secondbar li{
+    list-style: none;
+    padding: 2px;
+    text-align: center;
+    margin-left: 5px;
+    font-size: 11px;
+  }
+  .toplink{
+    width: 110px;
+    margin-right: 5px;
+  }
+}
+ 
