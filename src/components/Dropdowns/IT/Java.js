@@ -219,7 +219,6 @@ const Java = () => {
                   key={item.InterestLevel}
                   reverse
                   label={item.InterestLevel}  
-                  <label>23</label>
                   name="ProgramName"
                   type="radio"
                   id={`reverse-radio-${item.InterestLevel}`}
